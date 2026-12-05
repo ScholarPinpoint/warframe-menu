@@ -1,0 +1,8 @@
+# xerx-66c8d3
+bin/
+*.log
+*.lock.bak
+Thumbs.db
+*.user
+target/
+# page-xerx-66c8d3
