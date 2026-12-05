@@ -1,0 +1,9 @@
+name: sh-xerx66c8d3
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# page-xerx-66c8d3
